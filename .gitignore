@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.vscode/
+.env
+.env.*
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Personal usage data
+data/*.csv
+stats.json
+
+# Personal usage charts
+reports/*.png
